@@ -37,7 +37,7 @@ Python, Batch, Bash, JavaScript, HTML, CSS, AutoIt, Lua, SQL
 - [nixcraft](https://x.com/nixcraft/status/1419969356243476483) on X — my Windows port of screenfetch
 - [Codeby](https://codeby.net/threads/userrecon-poisk-pol-zovatelya-cherez-75-sotsial-nykh-setei.64923/) and [Rutube](https://rutube.ru/video/6c6d483aa7006bef6770933a69300218/) — walkthroughs of userrecon-win
 - [Blast.hk](https://www.blast.hk/threads/208066/) and [CyberForum](https://www.cyberforum.ru/viruses/thread3150560.html) — malware analysis and reverse engineering threads
-- [Hack Forums](https://hackforums.net/showthread.php?pid=62018411) — discussion of file extension spoofing methods and extspoof
+- [Hack Forums](https://hackforums.net/showthread.php?pid=62018411) — discussion of file extension spoofing methods
 
 *…and more on [zaktabyte.dev/#mentions](https://zaktabyte.dev/#mentions)*
 
