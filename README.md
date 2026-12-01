@@ -5,6 +5,8 @@
   </picture>
 </div>
 
+<br>
+
 **Self-taught Software Engineer and Penetration Tester based in Poland.** I wrote my first lines of code at nine, mostly because I wanted to know how things worked.
 
 I learn by building: when I don't understand something, I take it apart and reimplement it myself. That habit is why most of my work sits in automation, Linux, cybersecurity and self-hosting
